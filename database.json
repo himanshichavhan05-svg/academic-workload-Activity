@@ -1,0 +1,84 @@
+{
+    "dishipal001@gmail.com": {
+        "name": "Dishi Pal",
+        "password": "wmgo aeid hmbk dwmx",
+        "history": {}
+    },
+    "mayankchavhan0369@gmail.com": {
+        "name": "mayank",
+        "password": "mukul@123",
+        "history": {
+            "2026-05-02": {
+                "activities": [
+                    {
+                        "activity": "Lecture",
+                        "start": "09:00",
+                        "end": "10:00",
+                        "timestamp": "20:56:05"
+                    }
+                ],
+                "total_hours": 4.0
+            }
+        }
+    },
+    "himanshichavhan05@gmail.com": {
+        "name": null,
+        "password": "222222",
+        "history": {}
+    },
+    "mayankchavhan04@gmail.com": {
+        "name": null,
+        "password": "555555",
+        "history": {}
+    },
+    "shrutijoshi26@gmail.com": {
+        "name": null,
+        "password": "101010",
+        "history": {}
+    },
+    "trishathakre05@gmail.com": {
+        "name": null,
+        "password": "787878",
+        "history": {}
+    },
+    "huhadnuwdh@gmail.com": {
+        "name": "",
+        "password": "8888888",
+        "history": {}
+    },
+    "efmknfk4@gmail.com": {
+        "name": "",
+        "password": "efnjenf",
+        "history": {}
+    },
+    "dishipal05@gmail.com": {
+        "name": "",
+        "password": "dishi",
+        "history": {}
+    },
+    "paldishi05@gmail.com": {
+        "name": "",
+        "password": "qwert",
+        "history": {}
+    },
+    "pdishi052@gmail.com": {
+        "name": "",
+        "password": "123456",
+        "history": {}
+    },
+    "mukulmansi05@gmail.com": {
+        "name": "",
+        "password": "mukul@123",
+        "history": {}
+    },
+    "mukulchavhan05@gmail.com": {
+        "name": "",
+        "password": "999999",
+        "history": {}
+    },
+    "dishipal0101@gmail.com": {
+        "name": "",
+        "password": "556655",
+        "history": {}
+    }
+}
